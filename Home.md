@@ -2,6 +2,16 @@ Welcome to the ScriptBuilder wiki!
 
 Script Builder is a simple quick interface to build script files on the go! Syntax is highlighted as you type.
 
+## Update - Ubuntu/Debian installation packages available to add to apt source list
+
+```
+curl -s --compressed "https://raw.githubusercontent.com/justlostintime/ppa/main/ubuntu/KEY.gpg" | sudo apt-key add -
+sudo curl -s --compressed -o /etc/apt/sources.list.d/gsh.list "https://raw.githubusercontent.com/justlostintime/ppa/main/ubuntu/gsh.list"
+sudo apt update
+```
+
+# Description
+
 This is a good tool to learn basic syntax, develop simple tools and applications. You may now load the Gambas.one examples from the playground into the Editor Look for the "New From Playground Examples" under the File menu.
 
 When script builder is started it opens and empty editor. You may start a new file by selecting "NEW" from the menu.
