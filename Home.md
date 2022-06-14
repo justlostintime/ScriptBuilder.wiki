@@ -1,5 +1,4 @@
 Welcome to the ScriptBuilder wiki!
-Needs some with wed skill.... LOL
 
 Script Builder is a simple quick interface to build script files on the go! Syntax is highlighted as you type.
 
@@ -75,4 +74,4 @@ MMain.Main.14: This is a debug line
 
 Please refer to manual DEBUG reference for all the details.
 
-Ref: Gambas 3 Script Builder 2020
+Ref: Gambas 3 Script Builder 2022
